@@ -1,0 +1,17 @@
+fastapi>=0.95
+uvicorn[standard]>=0.22
+python-dotenv>=1.0
+orjson>=3.9
+azure-search-documents>=11.3.0
+azure-core>=1.27.0
+openai>=1.0
+codecarbon>=3.0
+pymupdf==1.24.9
+python-dotenv==1.0.1
+tqdm==4.66.4
+orjson==3.10.7
+codecarbon
+azure-search-documents==11.6.0b7
+azure-core==1.30.2
+requests==2.32.3
+azure-ai-openai==1.0.0b7

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "1",
+    "category": "answerable",
+    "question": "",
+    "ground_truth": "",
+      "sources": [
+        {
+          "doc_id": ""
+        }
+      ]
+  },
+  {
+    "id": "2",
+    "category": "non-answerable",
+    "question": "",
+    "ground_truth": "",
+      "sources": [
+        {
+          "doc_id": ""
+        }
+      ]
+    }
+
+]
