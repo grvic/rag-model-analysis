@@ -1,4 +1,4 @@
-# RAG Model Analysis
+# Retrieval Augmented Generation Model Analysis
 
 A modular, energy-aware pipeline for evaluating Retrieval-Augmented Generation (RAG) systems with configurable LLMs, hybrid search, and emissions tracking.
 
@@ -91,4 +91,4 @@ Pull requests and issues welcome! Please document any new features or changes.
 ---
 
 ## License
-MIT License
+CC License
